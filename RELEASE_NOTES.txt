@@ -1,19 +1,16 @@
-La ficha dice «hace unos segundos», no «ahora»
-«Corregir» lleva hasta la conexión del equipo y el foco vuelve a su sitio
-Con vCenter fallando, ni alertas recuperadas de mentira ni VM en pausa en línea
-Alertas: el foco no se va del buscador ni de otro problema al acabar una acción
-Alertas: al acabar una acción no se mueve lo que se esté viendo si ya es otro problema
-La causa del fallo, en el Resumen y en la ficha del equipo
-Alertas: el problema que se está viendo no cambia solo, y avisa si ya se ha resuelto
-Actividad: reconocer y silenciar alertas, con nombre y equipos
-Alertas: el menú sabe si algún problema es crítico y la actividad guarda de qué equipos se reconoce
-Una VM cuyo agente informa sigue en línea aunque falle su vCenter
-Alertas: página nueva, por problemas y con su causa
-Alertas: la causa solo va en las alertas de equipo caído o sin datos
-Alertas: reconocer varias a la vez, causa en cada alerta y contador del menú por problemas
-Causa de los equipos caídos o sin datos, tomada de su conector
-Sesión: al salir se carga la página de nuevo y el formulario de acceso queda vacío tras entrar
-Portada: su fondo oscuro ya no se queda puesto en toda la aplicación tras entrar
-Avisos: el correo cuenta todos los equipos afectados, no solo los del primer nivel
-Alertas: las VM de un host caído por su vCenter ya no se pierden de la lista
-Resumen: fuera «Añadir equipo», que ya está en Dispositivos
+Integraciones: los tres botones de una conexión que falla caben en una línea a 320 px
+Integraciones y Dispositivos: repaso del árbitro (foco, 320 px, reintentar y nombres de estado)
+Canales: guardados en cola, primera conexión encendida y destinatarios sin guardar a salvo
+Entrar no lleva nunca a otro dominio, y /ajustes?tab=constructor ya no da error
+FortiSwitch: una respuesta vacía no tapa el formato desconocido, y el registro no escribe claves ajenas
+FortiSwitch: el registro dice por qué falta la salud, sin números de serie ni nombres
+Integraciones y Canales: los enlaces antiguos cambian de pestaña y el foco vuelve tras guardar
+Barra superior: el rango temporal, en su propio Suspense para que la web compile
+Dispositivos por grupos y en filas compactas, y barra superior y menú más limpios
+FortiSwitch: el registro de formato desconocido incluye las unidades
+Canales de aviso: la conexión de correo y Telegram, dentro de Alertas
+FortiSwitch: solo se acepta el uso en %, y solo de switches que constan conectados
+Integraciones en pestañas, con las conexiones que fallan primero
+FortiSwitch: una lectura con otra unidad no es un porcentaje, y el estado de los switches no tumba el sondeo de salud
+Ficha del switch: CPU y memoria en la cabecera y en Rendimiento
+FortiSwitch: CPU y memoria, y temperaturas que llegan dentro de «status»
