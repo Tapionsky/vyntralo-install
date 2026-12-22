@@ -1,14 +1,15 @@
-Ficha: el halo de las esferas no ensancha la página en móviles pequeños
-Contadores de alertas en tableta, minigráficas en el móvil y contrastes
-Acceso: el segundo factor no solapa el botón con sus enlaces
-Estilo: barra superior en claro, foco no tapado, textos de ejemplo y casillas
-Resumen: la esfera no cuenta equipos en pausa y las bolas abren la lista sin filtros previos
-Topología: SVG exportado válido, origen de cada equipo y recuento por tipo
-Ajustes, usuarios y cuenta: mismas formas y etiquetas
-Topología: nodos en cápsula y vista por capas en el móvil
-Alertas: contadores en bolas y filtros en una fila
-Dispositivos y ficha: iconos por tipo, esferas de uso y botón Añadir
-Resumen: esfera del estado de la red e indicadores
-Navegación: menú con losetas, barra superior y barra inferior en el móvil
-Marca: logo y pantalla de acceso con el nuevo estilo
-Estilo: colores por sección, fuente Onest y piezas comunes
+Resumen: los botones de la cabecera caben en una línea en tableta
+Dispositivos: el filtro que viene del Resumen queda a la vista y se llama igual, «Sin datos»
+Alertas: las que llegan mientras se mira entran con un destello
+Portada: el corte de móvil, a 920 px
+Efectos: la luz del cursor no recalcula la tarjeta entera y el interruptor llega a otras pestañas
+Resumen: sin datos de equipos se siguen viendo las alertas, y el estado sale de las dos lecturas
+Dispositivos: lo que está en pausa sale como «Desactivado», no como falta de datos
+Resumen: la órbita cabe en pantallas de 320 px
+Portada: una esfera con los equipos en órbita que crece al entrar
+Móvil: número de alertas en la barra inferior
+Dispositivos: abrir la lista ya filtrada por estado desde el Resumen
+Resumen: filas sin huecos, cabecera más corta y tarjetas con barra o segmentos
+Resumen: esfera con en línea, sin datos y caídos, y alertas agrupadas por reconocer
+Efectos: luz del cursor en las tarjetas, tacto en los botones y gráficas que laten en «ahora»
+Efectos: interruptor en Mi cuenta y una sola regla para reducir el movimiento
