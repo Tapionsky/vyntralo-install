@@ -1,5 +1,14 @@
-Topología: salvaguardas antes de retirar equipos
-Topología: nodos «sin verse», quitarlos desde el mapa y plazos en Sistema › Topología
-Topología: plazos configurables y retirada de equipos y vecinos que dejan de verse
-Actualizador: apunta el remoto de las instalaciones existentes a vyntralo-install
-Repositorios: nombres vyntralo y vyntralo-install en workflow, instalador y documentación
+Ficha: el halo de las esferas no ensancha la página en móviles pequeños
+Contadores de alertas en tableta, minigráficas en el móvil y contrastes
+Acceso: el segundo factor no solapa el botón con sus enlaces
+Estilo: barra superior en claro, foco no tapado, textos de ejemplo y casillas
+Resumen: la esfera no cuenta equipos en pausa y las bolas abren la lista sin filtros previos
+Topología: SVG exportado válido, origen de cada equipo y recuento por tipo
+Ajustes, usuarios y cuenta: mismas formas y etiquetas
+Topología: nodos en cápsula y vista por capas en el móvil
+Alertas: contadores en bolas y filtros en una fila
+Dispositivos y ficha: iconos por tipo, esferas de uso y botón Añadir
+Resumen: esfera del estado de la red e indicadores
+Navegación: menú con losetas, barra superior y barra inferior en el móvil
+Marca: logo y pantalla de acceso con el nuevo estilo
+Estilo: colores por sección, fuente Onest y piezas comunes
