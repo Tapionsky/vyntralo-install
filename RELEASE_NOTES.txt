@@ -1,15 +1,19 @@
-Resumen: los botones de la cabecera caben en una línea en tableta
-Dispositivos: el filtro que viene del Resumen queda a la vista y se llama igual, «Sin datos»
-Alertas: las que llegan mientras se mira entran con un destello
-Portada: el corte de móvil, a 920 px
-Efectos: la luz del cursor no recalcula la tarjeta entera y el interruptor llega a otras pestañas
-Resumen: sin datos de equipos se siguen viendo las alertas, y el estado sale de las dos lecturas
-Dispositivos: lo que está en pausa sale como «Desactivado», no como falta de datos
-Resumen: la órbita cabe en pantallas de 320 px
-Portada: una esfera con los equipos en órbita que crece al entrar
-Móvil: número de alertas en la barra inferior
-Dispositivos: abrir la lista ya filtrada por estado desde el Resumen
-Resumen: filas sin huecos, cabecera más corta y tarjetas con barra o segmentos
-Resumen: esfera con en línea, sin datos y caídos, y alertas agrupadas por reconocer
-Efectos: luz del cursor en las tarjetas, tacto en los botones y gráficas que laten en «ahora»
-Efectos: interruptor en Mi cuenta y una sola regla para reducir el movimiento
+La ficha dice «hace unos segundos», no «ahora»
+«Corregir» lleva hasta la conexión del equipo y el foco vuelve a su sitio
+Con vCenter fallando, ni alertas recuperadas de mentira ni VM en pausa en línea
+Alertas: el foco no se va del buscador ni de otro problema al acabar una acción
+Alertas: al acabar una acción no se mueve lo que se esté viendo si ya es otro problema
+La causa del fallo, en el Resumen y en la ficha del equipo
+Alertas: el problema que se está viendo no cambia solo, y avisa si ya se ha resuelto
+Actividad: reconocer y silenciar alertas, con nombre y equipos
+Alertas: el menú sabe si algún problema es crítico y la actividad guarda de qué equipos se reconoce
+Una VM cuyo agente informa sigue en línea aunque falle su vCenter
+Alertas: página nueva, por problemas y con su causa
+Alertas: la causa solo va en las alertas de equipo caído o sin datos
+Alertas: reconocer varias a la vez, causa en cada alerta y contador del menú por problemas
+Causa de los equipos caídos o sin datos, tomada de su conector
+Sesión: al salir se carga la página de nuevo y el formulario de acceso queda vacío tras entrar
+Portada: su fondo oscuro ya no se queda puesto en toda la aplicación tras entrar
+Avisos: el correo cuenta todos los equipos afectados, no solo los del primer nivel
+Alertas: las VM de un host caído por su vCenter ya no se pierden de la lista
+Resumen: fuera «Añadir equipo», que ya está en Dispositivos
