@@ -1,26 +1,37 @@
-Página /pantalla: pie completo en vertical, margen al caducar el código y documentación más exacta
-Pantallas: sin 401 falso justo al vincular, y el nombre de quien reconoce tampoco lleva direcciones
-Pantallas vinculadas: corregir el código sin perder el cursor y estado «Conectando»
-Página /pantalla: se recarga con la web nueva, aguanta fallos, suena con cada crítica y se lee en vertical
-Pantallas: códigos limitados por red, sin peticiones de otras webs, solo críticas filtradas en el servidor y más datos ocultos
-Proxy: mientras la web arranca, /pantalla se reintenta sola
-Documentación de la pantalla de alertas
-Usuarios y acceso: pestaña Pantallas
-Página /pantalla: solo alertas, a tamaño de tele, con vinculación por código
-Frontend: piezas compartidas de alertas, pantalla encendida y diálogo de confirmar
-Pantallas vinculadas: API para vincular con un código, credencial que solo lee alertas y desvincular (migración 0033)
-Inventario: al reconocer la VM de un agente, el nombre puesto a mano se sigue viendo
-Inventario: una sola regla para no perder nada escrito a mano al desaparecer una fuente
-Inventario: separar devuelve cada ficha como estaba, también tras excluir redes o recrear el conector
-Inventario: lo escrito a mano no se pierde al excluir una red ni al unir fichas
-Inventario: aviso flotante con Deshacer, búsqueda sin tildes, notas de licencias y errores junto a su campo
-Diálogos, fichas y menús devuelven el foco a quien los abrió
-CSV y licencias: importar sin congelar datos, todos los errores de la fila y tope de tiempo al avisar
-Inventario: lo que un equipo dice de sí mismo no cambia la ficha de otro
-Pantallas de Inventario y Licencias
-Inventario: sección en el menú con su color, tipos de la API y registro de actividad
-Inventario: nombre con marca para lo que llega sin él y redes también en modo demo
-Pruebas y documentación del inventario y las licencias
-API del inventario y de las licencias, con CSV y avisos de caducidad
-Inventario: una ficha por equipo a partir de lo que ya se sabe
-Agente: marca, modelo y número de serie del servidor
+Discos: quién manda con un agente callado y saltos en discos con pocos días
+Discos: textos de la gráfica sin pisarse, previsión aparte en Plantillas y panel a la vista desde el Resumen
+Discos: sin fecha por un solo salto o un disco parado, y repetidos solo si el otro informa
+Fechas: eje de tramos de dos días y candados de consultas fallidas
+Docs: consumo y previsión de los discos
+Fechas: nombres de día correctos con el cambio de hora y barra dentro del margen a 375 px
+Discos: consumo y previsión en las fichas y en el Resumen
+Históricos: sin arrastrar valores tras una caída, cachés con tope y cambio de hora
+Discos: API de previsión y alerta opcional
+Documentación de los históricos
+Discos: cálculo de cuándo se llenarán
+Barra superior: 30 y 90 días y fechas a elegir
+Sistema › Historial: qué se guarda, cuánto tiempo y lo que ocupa
+Gráficas: banda hasta el máximo y etiquetas para periodos largos
+Periodos: tramos que empiezan donde empieza el periodo, y pruebas del histórico
+API: periodos de 30 y 90 días y fechas elegidas, con media y máximo
+Archivo por horas: 90 días más un año, comprimido (migración 0036)
+Escaneo de redes: se puede detener también mientras se esperan los nombres
+Escaneo de redes: detener al instante, DNS lento, redes que cambian y foco
+Documentación del escaneo de redes
+Descubiertos: escanear redes, avance y resultado
+Inventario: escaneo de rangos de red (migración 0035)
+Descubiertos: para unir por MAC solo cuentan los equipos que siguen ahí
+Descubiertos: la unión por MAC nunca elige la propia ficha y respeta lo unido a mano
+Descubiertos: lo añadido no se borra por coincidir con la IP de otro equipo
+Descubiertos: el aviso no tapa los botones, error a la vista y foco del teclado
+Descubiertos: la decisión es de cada fuente
+Ventanas: sin salto de ancho mientras cargan
+Ventanas: columnas equilibradas y textos sin cortar
+Documentación de Descubiertos
+Inventario: pestaña Descubiertos y qué hacer con cada red
+Inventario: lo visto en la red espera en Descubiertos (migración 0034)
+Resto de ventanas en horizontal: usuarios, credenciales, agentes, widgets, topología
+Plantillas y alertas propias: ventanas en horizontal
+Añadir equipo o servicio: una columna por grupo y formularios en dos columnas
+Inventario: licencias, equipos y redes en horizontal
+Ventanas: tres anchos y contenido en dos columnas
