@@ -1,16 +1,26 @@
-Integraciones: los tres botones de una conexión que falla caben en una línea a 320 px
-Integraciones y Dispositivos: repaso del árbitro (foco, 320 px, reintentar y nombres de estado)
-Canales: guardados en cola, primera conexión encendida y destinatarios sin guardar a salvo
-Entrar no lleva nunca a otro dominio, y /ajustes?tab=constructor ya no da error
-FortiSwitch: una respuesta vacía no tapa el formato desconocido, y el registro no escribe claves ajenas
-FortiSwitch: el registro dice por qué falta la salud, sin números de serie ni nombres
-Integraciones y Canales: los enlaces antiguos cambian de pestaña y el foco vuelve tras guardar
-Barra superior: el rango temporal, en su propio Suspense para que la web compile
-Dispositivos por grupos y en filas compactas, y barra superior y menú más limpios
-FortiSwitch: el registro de formato desconocido incluye las unidades
-Canales de aviso: la conexión de correo y Telegram, dentro de Alertas
-FortiSwitch: solo se acepta el uso en %, y solo de switches que constan conectados
-Integraciones en pestañas, con las conexiones que fallan primero
-FortiSwitch: una lectura con otra unidad no es un porcentaje, y el estado de los switches no tumba el sondeo de salud
-Ficha del switch: CPU y memoria en la cabecera y en Rendimiento
-FortiSwitch: CPU y memoria, y temperaturas que llegan dentro de «status»
+Página /pantalla: pie completo en vertical, margen al caducar el código y documentación más exacta
+Pantallas: sin 401 falso justo al vincular, y el nombre de quien reconoce tampoco lleva direcciones
+Pantallas vinculadas: corregir el código sin perder el cursor y estado «Conectando»
+Página /pantalla: se recarga con la web nueva, aguanta fallos, suena con cada crítica y se lee en vertical
+Pantallas: códigos limitados por red, sin peticiones de otras webs, solo críticas filtradas en el servidor y más datos ocultos
+Proxy: mientras la web arranca, /pantalla se reintenta sola
+Documentación de la pantalla de alertas
+Usuarios y acceso: pestaña Pantallas
+Página /pantalla: solo alertas, a tamaño de tele, con vinculación por código
+Frontend: piezas compartidas de alertas, pantalla encendida y diálogo de confirmar
+Pantallas vinculadas: API para vincular con un código, credencial que solo lee alertas y desvincular (migración 0033)
+Inventario: al reconocer la VM de un agente, el nombre puesto a mano se sigue viendo
+Inventario: una sola regla para no perder nada escrito a mano al desaparecer una fuente
+Inventario: separar devuelve cada ficha como estaba, también tras excluir redes o recrear el conector
+Inventario: lo escrito a mano no se pierde al excluir una red ni al unir fichas
+Inventario: aviso flotante con Deshacer, búsqueda sin tildes, notas de licencias y errores junto a su campo
+Diálogos, fichas y menús devuelven el foco a quien los abrió
+CSV y licencias: importar sin congelar datos, todos los errores de la fila y tope de tiempo al avisar
+Inventario: lo que un equipo dice de sí mismo no cambia la ficha de otro
+Pantallas de Inventario y Licencias
+Inventario: sección en el menú con su color, tipos de la API y registro de actividad
+Inventario: nombre con marca para lo que llega sin él y redes también en modo demo
+Pruebas y documentación del inventario y las licencias
+API del inventario y de las licencias, con CSV y avisos de caducidad
+Inventario: una ficha por equipo a partir de lo que ya se sabe
+Agente: marca, modelo y número de serie del servidor

@@ -26,6 +26,15 @@
 	handle {
 		reverse_proxy frontend:3000
 	}
+	# Si la web aún está arrancando (tras un corte de luz o una actualización), la tele del despacho lo
+	# reintenta sola: no hay nadie delante para recargar la página.
+	handle_errors {
+		@pantalla path /pantalla
+		handle @pantalla {
+			header Content-Type "text/html; charset=utf-8"
+			respond `<!doctype html><meta http-equiv="refresh" content="10"><h1>Vyntralo está arrancando…</h1>` 503
+		}
+	}
 }
 
 {$FABRIC_SITE_ADDRESS} {
