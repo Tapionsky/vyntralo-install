@@ -20,7 +20,7 @@ if [[ "${FABRIC_RESTORE_YES:-}" != "1" ]]; then
 fi
 
 echo "▸ Parando servicios que usan la base de datos"
-docker compose stop api collector notifier frontend proxy
+docker compose stop api collector notifier mobile frontend proxy
 
 echo "▸ Recreando la base de datos vacía"
 docker compose exec -T db psql -v ON_ERROR_STOP=1 -U "$U" -d postgres \

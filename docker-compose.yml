@@ -80,6 +80,21 @@ services:
     depends_on:
       api: { condition: service_healthy }
 
+  # Conexión de salida con el relé de la app móvil (WebSocket; si un proxy lo corta, sondea por HTTP).
+  # Con FABRIC_MOBILE_ENABLED apagado o sin FABRIC_MOBILE_RELAY_URL se queda en reposo (sin conexiones
+  # ni base de datos): no hace falta quitarlo. El healthcheck mira que su bucle siga vivo.
+  mobile:
+    <<: *backend
+    command: ["mobile"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,sys,time; sys.exit(0 if time.time() - os.path.getmtime('/tmp/fabricview-mobile.health') < 120 else 1)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+    depends_on:
+      api: { condition: service_healthy }
+
   frontend:
     image: ${FABRIC_REGISTRY:-ghcr.io/tapionsky}/fabricview-frontend:${FABRIC_VERSION:-latest}
     build:
