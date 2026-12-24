@@ -1,40 +1,12 @@
-CI: movil-e2e sin el contexto runner en el env del trabajo (invalidaba el flujo)
-App móvil: últimos ajustes del emparejamiento con la app bloqueada
-App móvil: al desbloquear se vuelve al emparejamiento a medias sin cancelarlo
-CI: permisos de solo lectura, versiones fijas de pip en movil-e2e y clave del relé enmascarada
-App móvil: el emparejamiento sigue aunque la app se bloquee
-App móvil: abandonar un emparejamiento manda unpair, tope también al leer el cuerpo
-CI: prueba de extremo a extremo de la app móvil con el relé local y el servidor de pruebas
-App móvil: README con el desarrollo, la prueba de extremo a extremo y las decisiones de la fase 1
-App móvil: textos largos a 375 px (nombre de servidor de 120 caracteres, tarjeta de resueltas)
-App móvil: bloqueo y emparejamiento seguros, y quitar un servidor sin el relé
-App móvil: núcleo más robusto tras la revisión
-CI: tipos, lint y pruebas de la app móvil
-App móvil: ajustes tras probarla en Expo web contra el relé local
-App móvil: prueba de extremo a extremo con el relé local y el cifrado del backend
-App móvil: pantallas con el estilo MacPaw (bloqueo, emparejar, Resumen, Alertas, detalle, Ajustes y servidores)
-App móvil: UTF-8 estricto sin TextDecoder, fichero de estado cifrado y textos de tiempo
-App móvil: cliente del relé, emparejamiento y buzón con pruebas contra un relé de mentira
-App móvil: núcleo de cifrado con @noble y pruebas con los vectores del servidor
-Móvil: bad_request es un error de la instalación, no del sobre: no se descarta y se explica en Estado del servidor
-Docs: los errores de la instalación no tiran sobres; solo caducan a las 24 h
-Pruebas: 10 stale_timestamp seguidos no borran nada, espera con Retry-After y cola ocupada por otro proceso
-Móvil: espera común también tras un rechazo del relé, respetando Retry-After, y «Reloj del servidor desfasado» en Estado del servidor
-Móvil: un error del relé que no es del sobre corta la vuelta sin contar intentos (sin salto tras 5); candado en la transacción de la cola
-Docs y web: la app ordena por ctr y acepta los atrasados; host puede ser una IP; también llega a los de solo lectura
-Pruebas: orden por móvil tras un fallo, espera sin red, salto tras 5 rechazos, relevo entre servicios, 4001 y revocaciones con la app apagada
-Móvil: pedir al relé respuestas sin comprimir (Accept-Encoding: identity), con el tope intacto
-Móvil: espera común de la cola sin red, un solo servicio con candado de Postgres, espera tras 4001 y cola de eventos acotada
-Móvil: los sobres de un móvil no se adelantan al que espera reintento; tras 5 rechazos se salta con auditoría
-Docs: contenido de alert y action_result, preferencias, canal Móvil y servicio mobile
-Pruebas: servicio mobile y canal Móvil con relé simulado por WebSocket y HTTP
-Web: tarjeta del canal Móvil en Alertas, servicio en Estado del servidor y aviso de móvil sin notificaciones
-Despliegue: servicio mobile en compose, en reposo si la app móvil está desactivada, con healthcheck
-Alertas: canal «Móvil» que encola un sobre cifrado por alerta y por móvil sin bloquear correo ni Telegram
-Móvil: servicio mobile con WebSocket al relé, sondeo HTTP de respaldo, acciones prefs/unpair y rotación de la clave X25519
-Móvil: leer bien las respuestas comprimidas del relé (wrangler dev y Cloudflare usan gzip)
-Móvil: cola de sobres (migración 0039) con reintentos, caducidad de 24 h y preferencias de aviso
-Móvil: cambiar el tipo de LDAP revoca si cambia el filtro de usuarios efectivo
-Móvil (web): botón Copiar al lado de los comandos y correos largos recortados con «…» y title
-Móvil: LDAP no revoca por servidores ni tipo; con ldap_changed cierra sesiones y emparejamientos del directorio
-Móvil: reintento periódico de las revocaciones pendientes en el notifier y en GET /mobile/status
+Pruebas del servicio móvil: esperar a que el servicio confirme en vez de mirar enseguida
+Resumen: la chapa de las esferas no se sale en el móvil
+Resumen: los avisos y las críticas se ven en las esferas
+Tonos: sin audio en segundo plano, solo en iPhone, se libera al terminar y accesibilidad
+Base de datos: apagar la telemetría de TimescaleDB
+App móvil: elegir el tono de las críticas y de los avisos (6 tonos propios), compilación 3
+Relé: tono de aviso elegido por el móvil para cada gravedad
+App móvil: alertas activas solo si ya no avisarán, con el canal encendido y sin carreras
+App móvil: mandar a cada móvil nuevo las alertas que ya estaban activas
+App móvil: eas.json mínimo para las credenciales de avisos push
+App móvil: proyecto de Expo (avisos push) y compilación 2
+App móvil: icono, número de compilación y versiones de worklets, reanimated y gesture-handler de Expo SDK 58 para compilar en iOS

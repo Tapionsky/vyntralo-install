@@ -24,7 +24,8 @@ services:
     image: timescale/timescaledb:latest-pg17
     restart: unless-stopped
     # pg_stat_statements: consultas más costosas en Sistema › Estado del servidor.
-    command: ["postgres", "-c", "shared_preload_libraries=timescaledb,pg_stat_statements", "-c", "pg_stat_statements.track=top"]
+    # Telemetría de TimescaleDB apagada: aquí prevalece sobre el «basic» que la imagen deja en postgresql.conf.
+    command: ["postgres", "-c", "shared_preload_libraries=timescaledb,pg_stat_statements", "-c", "pg_stat_statements.track=top", "-c", "timescaledb.telemetry_level=off"]
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-fabricview}
       POSTGRES_USER: ${POSTGRES_USER:-fabricview}
