@@ -1,27 +1,15 @@
-Inventario de los PC: al monitorizarlo manda el agente, también en la serie
-Inventario de los PC: prueba en Windows desde PowerShell 7 y sin perder la serie al monitorizar
-Inventario de los PC: no fiarse de lo que declaran, limpiar lo recibido y completar la guía
-Documentar cómo inventariar los PC con una directiva de grupo
-Inventario: descargar el script de los PC, con la guía de la directiva
-Script de inventario de los PC, probado contra un servidor HTTPS
-Pruebas: esperar a que el servicio guarde la baja del móvil y más margen a la prueba de firmas ajenas del relé
-Inventario: recibir lo que envían los PC con un script de directiva
-App móvil: barra de pestañas fija abajo, de lado a lado; compilación 4
-App móvil: interruptor para permitir capturas en iPhone (siempre bloqueadas al emparejar)
-vCenter: leer los discos de los hosts de uno en uno y seguir por donde iba
-Inventario: que un dato raro o un disco colgado no pare nada, y decir qué falta
-Inventario: discos iguales en una línea y de dónde sale cada dato
-Inventario: ver el hardware en la lista y en la ficha
-Inventario: procesador, memoria y discos de hosts, VM, servidores y NAS
-Agente: procesador, memoria instalada y discos en el informe
-Ficha: qué hacer cuando una conexión sale con otro nombre
-Inventario: poder separar siempre la conexión que ha cambiado de nombre
-Inventario: de una ficha con algo escrito no sale ninguna conexión sola; se avisa y decide una persona
-Inventario: un dock solo sale de una ficha con pruebas, y la ficha no toma el nombre de otro
-Descubiertos: decir por qué van juntas, preguntar antes de separar y no perder el foco
-Descubiertos: que un nombre repetido, prestado o cambiado no junte de más
-Documentar cómo se juntan las conexiones en Descubiertos
-Descubiertos: ver las conexiones de cada equipo y separar la que no es suya
-Inventario: una fila por equipo en Descubiertos, con todas sus conexiones
-Modo demo: las dos WAN del FortiGate también con direcciones de documentación
-Modo demo: túneles VPN con direcciones reservadas para documentación
+Móvil: la hora del sobre firmado decide si el botón del aviso reconoce; accountExpires con esquema
+Móvil: correcciones del árbitro (directorio con su filtro, la web reconoce aunque falle el móvil, aviso solo según el relé)
+App móvil: compilación 6
+App móvil: aviso en pantalla si Vyntralo ha dejado de responder (según el relé)
+Servicio móvil: latido al relé mientras Vyntralo está sano, silencio anunciado al pararse y apagado con el canal
+Relé: avisa a los móviles si Vyntralo deja de mandar su latido (y cuando vuelve)
+App móvil: botón «Reconocer», quién se ocupa y el botón en el aviso (solo administradores)
+App móvil (núcleo): reconocer, rol del usuario y quién se ocupa de cada alerta
+Pruebas: la auditoría del reconocimiento se busca por su alerta
+Relé: el aviso de un solo sobre dice cuál es y lleva la categoría con «Reconocer»
+Pruebas: la última migración es la 0042
+Móvil: reconocer alertas desde el móvil, solo administradores (también comprobado en LDAP)
+Móvil: los móviles se enteran de quién reconoce una alerta (web o móvil)
+Móvil: mensaje «me» con el rol del usuario, reenviado si cambia
+App móvil: la rueda de actualizar solo sale al tirar, no con las sincronizaciones de fondo; compilación 5
