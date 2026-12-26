@@ -1,15 +1,5 @@
-Móvil: la hora del sobre firmado decide si el botón del aviso reconoce; accountExpires con esquema
-Móvil: correcciones del árbitro (directorio con su filtro, la web reconoce aunque falle el móvil, aviso solo según el relé)
-App móvil: compilación 6
-App móvil: aviso en pantalla si Vyntralo ha dejado de responder (según el relé)
-Servicio móvil: latido al relé mientras Vyntralo está sano, silencio anunciado al pararse y apagado con el canal
-Relé: avisa a los móviles si Vyntralo deja de mandar su latido (y cuando vuelve)
-App móvil: botón «Reconocer», quién se ocupa y el botón en el aviso (solo administradores)
-App móvil (núcleo): reconocer, rol del usuario y quién se ocupa de cada alerta
-Pruebas: la auditoría del reconocimiento se busca por su alerta
-Relé: el aviso de un solo sobre dice cuál es y lleva la categoría con «Reconocer»
-Pruebas: la última migración es la 0042
-Móvil: reconocer alertas desde el móvil, solo administradores (también comprobado en LDAP)
-Móvil: los móviles se enteran de quién reconoce una alerta (web o móvil)
-Móvil: mensaje «me» con el rol del usuario, reenviado si cambia
-App móvil: la rueda de actualizar solo sale al tirar, no con las sincronizaciones de fondo; compilación 5
+Motor: las cifras dentro de un nombre (esx01, db2) sí cuentan como cambio de causa
+Móvil: cambios de causas sin cifras y como mucho uno cada 10 min; recorte por caracteres, accesibilidad y aviso de causas que faltan
+App móvil: compilación 7
+App móvil: causas de la alerta en el detalle y en la lista; sin rol no dice que solo pueden los administradores
+Móvil: las causas de la alerta llegan al móvil y se actualizan; el rol se repite cada día y al actualizar
