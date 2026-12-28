@@ -1,5 +1,15 @@
-Motor: las cifras dentro de un nombre (esx01, db2) sí cuentan como cambio de causa
-Móvil: cambios de causas sin cifras y como mucho uno cada 10 min; recorte por caracteres, accesibilidad y aviso de causas que faltan
-App móvil: compilación 7
-App móvil: causas de la alerta en el detalle y en la lista; sin rol no dice que solo pueden los administradores
-Móvil: las causas de la alerta llegan al móvil y se actualizan; el rol se repite cada día y al actualizar
+Informes: un periodo mal escrito en la dirección no rompe la página
+Informes: con sondeos lentos la alerta manda, y un correo a medias se reintenta
+Informes: gráfico al tacto, zonas de 44 px, semanas cortas y programar lo que se ve
+Informes: caídas sin lecturas a su minuto, meses antiguos sin cifras a medias y límites de uso
+Correo: despedirse mal no es un fallo, y un envío sin confirmar no se repite
+Informes: guía de uso y de cálculo
+Informes: ajustes a 375 px y en claro, y /informes ya no lleva al Resumen
+Informes: el usuario con el que se instala no se propone como destinatario
+Informes: pantallas de la lista, el informe mensual, la disponibilidad y los envíos
+Informes: sección en el menú, sus colores y las llamadas a la API
+API de informes y sus pruebas
+Informes en PDF y CSV, guardados y enviados por correo
+Informes: cálculo de disponibilidad, incidencias, capacidad, copias y caducidades
+Guardar cada ejecución de Veeam y las caídas del equipo raíz en el histórico
+Informes: tablas e historial de mantenimientos (migración 0044)
