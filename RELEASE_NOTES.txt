@@ -1,9 +1,10 @@
-Dashboards: las columnas quitadas no vuelven al tocar el filtro o la vista
-Dashboards: no perder lo elegido al cambiar de equipos, topes de la regla y aviso de datos sin actualizar
-Dashboards: ordenar por la media o el máximo y CSV sin perder cifras
-Docs: widgets a medida, plantillas y alto libre
-Dashboards: retoques de los widgets a medida tras revisarlos en el navegador
-Dashboards: montar un widget en tres pasos y plantillas
-Dashboards: widgets a medida en tabla, panal, barras, medidores, número y gravedad
-Dashboards: alto libre de los widgets
-Dashboards: datos de cualquier grupo de equipos para los widgets a medida
+Contar los snapshots de las VM apagadas en los dashboards
+Recordar qué VM se han leído bien para no retener avisos de snapshots
+Ajustar la prueba de lecturas incompletas de snapshots
+Conservar los avisos de snapshots tras un reinicio con lecturas incompletas
+No dar por vacíos los snapshots que vCenter no ha podido leer
+Una alerta por máquina también para las VM apagadas o sin vigilar
+Dashboards: columnas correctas al pasar a discos sin elegir tipo, y detalles de la ventana de configurar
+Ajustar la pestaña de snapshots en móvil
+Dashboards: ventana de configurar por pasos plegables, con tipos en rejilla y vista previa junto al título
+Leer los snapshots de todas las VM de vCenter y avisar por antigüedad
