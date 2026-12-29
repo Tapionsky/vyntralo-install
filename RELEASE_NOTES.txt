@@ -1,15 +1,9 @@
-Informes: un periodo mal escrito en la dirección no rompe la página
-Informes: con sondeos lentos la alerta manda, y un correo a medias se reintenta
-Informes: gráfico al tacto, zonas de 44 px, semanas cortas y programar lo que se ve
-Informes: caídas sin lecturas a su minuto, meses antiguos sin cifras a medias y límites de uso
-Correo: despedirse mal no es un fallo, y un envío sin confirmar no se repite
-Informes: guía de uso y de cálculo
-Informes: ajustes a 375 px y en claro, y /informes ya no lleva al Resumen
-Informes: el usuario con el que se instala no se propone como destinatario
-Informes: pantallas de la lista, el informe mensual, la disponibilidad y los envíos
-Informes: sección en el menú, sus colores y las llamadas a la API
-API de informes y sus pruebas
-Informes en PDF y CSV, guardados y enviados por correo
-Informes: cálculo de disponibilidad, incidencias, capacidad, copias y caducidades
-Guardar cada ejecución de Veeam y las caídas del equipo raíz en el histórico
-Informes: tablas e historial de mantenimientos (migración 0044)
+Dashboards: las columnas quitadas no vuelven al tocar el filtro o la vista
+Dashboards: no perder lo elegido al cambiar de equipos, topes de la regla y aviso de datos sin actualizar
+Dashboards: ordenar por la media o el máximo y CSV sin perder cifras
+Docs: widgets a medida, plantillas y alto libre
+Dashboards: retoques de los widgets a medida tras revisarlos en el navegador
+Dashboards: montar un widget en tres pasos y plantillas
+Dashboards: widgets a medida en tabla, panal, barras, medidores, número y gravedad
+Dashboards: alto libre de los widgets
+Dashboards: datos de cualquier grupo de equipos para los widgets a medida
